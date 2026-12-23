@@ -1,0 +1,4 @@
+numpy
+plotly
+qiskit
+qiskit-aer
